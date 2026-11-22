@@ -43,11 +43,11 @@
         "uno-ls": "uno-ls"
       },
       "locked": {
-        "lastModified": 1795097884,
-        "narHash": "sha256-R7juvBb0cFLidqmvxHH6KbTwOIIF5G786TNM0E1P9X0=",
+        "lastModified": 1795311567,
+        "narHash": "sha256-+AT95xKYtw1h/HD++yDBtXKngs8ryxYfBT+saZtkFRM=",
         "owner": "hooreique",
         "repo": "commut",
-        "rev": "a482f4c09b45d061e20659e08cfde52fe061783d",
+        "rev": "c56b0099f137f2fe191dc9ec05249a2a17a34e98",
         "type": "github"
       },
       "original": {
