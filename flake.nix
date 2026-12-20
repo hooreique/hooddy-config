@@ -3,6 +3,7 @@
 
   inputs = {
     hooddy.url = "github:hooreique/hooddy";
+    bpr.url = "github:hooreique/bpr";
     commut.url = "github:hooreique/commut";
     bukupan.url = "github:hooreique/bukupan";
     buku-journal.url = "github:hooreique/buku-journal";
@@ -11,6 +12,7 @@
   outputs =
     {
       hooddy,
+      bpr,
       commut,
       bukupan,
       buku-journal,
@@ -30,6 +32,8 @@
           ./bukupan.nix
           buku-journal.hooddyModules.default
           ./buku-journal.nix
+          bpr.hooddyModules.default
+          ./bpr.nix
         ];
       };
     };
